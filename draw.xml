@@ -1,0 +1,107 @@
+<mxfile host="app.diagrams.net">
+    <diagram name="Customer Segmentation Workflow">
+        <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1"
+            arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+
+                <!-- Start -->
+                <mxCell id="start" value="Start"
+                    style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" vertex="1" parent="1">
+                    <mxGeometry x="350" y="20" width="120" height="60" as="geometry" />
+                </mxCell>
+
+                <!-- Data Collection -->
+                <mxCell id="data" value="Data Collection&#xa;(Kaggle Dataset)"
+                    style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" vertex="1"
+                    parent="1">
+                    <mxGeometry x="300" y="120" width="200" height="70" as="geometry" />
+                </mxCell>
+
+                <!-- Preprocessing -->
+                <mxCell id="prep" value="Data Preprocessing&#xa;(Cleaning, Selection)"
+                    style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" vertex="1"
+                    parent="1">
+                    <mxGeometry x="300" y="220" width="200" height="70" as="geometry" />
+                </mxCell>
+
+                <!-- Scaling -->
+                <mxCell id="scale" value="Feature Scaling&#xa;(Standardization)"
+                    style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" vertex="1"
+                    parent="1">
+                    <mxGeometry x="300" y="320" width="200" height="70" as="geometry" />
+                </mxCell>
+
+                <!-- Elbow -->
+                <mxCell id="elbow" value="Elbow Method&#xa;(Find Optimal K)"
+                    style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" vertex="1"
+                    parent="1">
+                    <mxGeometry x="300" y="420" width="200" height="70" as="geometry" />
+                </mxCell>
+
+                <!-- KMeans -->
+                <mxCell id="kmeans" value="Apply K-Means Clustering"
+                    style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" vertex="1"
+                    parent="1">
+                    <mxGeometry x="300" y="520" width="200" height="70" as="geometry" />
+                </mxCell>
+
+                <!-- Evaluation -->
+                <mxCell id="eval" value="Evaluation&#xa;(Silhouette Score)"
+                    style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" vertex="1"
+                    parent="1">
+                    <mxGeometry x="300" y="620" width="200" height="70" as="geometry" />
+                </mxCell>
+
+                <!-- Visualization -->
+                <mxCell id="viz" value="Visualization&#xa;(Cluster Graph)"
+                    style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" vertex="1"
+                    parent="1">
+                    <mxGeometry x="300" y="720" width="200" height="70" as="geometry" />
+                </mxCell>
+
+                <!-- End -->
+                <mxCell id="end" value="Insights &amp; Business Decisions"
+                    style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="820" width="220" height="60" as="geometry" />
+                </mxCell>
+
+                <!-- Arrows -->
+                <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="start" target="data">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="data" target="prep">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="prep" target="scale">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="scale" target="elbow">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="elbow" target="kmeans">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="kmeans" target="eval">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="eval" target="viz">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;" edge="1"
+                    parent="1" source="viz" target="end">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
